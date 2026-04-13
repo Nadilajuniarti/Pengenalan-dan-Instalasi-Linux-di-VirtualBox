@@ -1,0 +1,24 @@
+# Langkah-langkah Download VirtualBox
+
+Deskripsi
+Bagian ini menjelaskan proses mengunduh dan menginstal aplikasi VirtualBox sebagai media virtualisasi.
+
+1) Langkah-langkah
+-Buka browser pada komputer
+-Cari “VirtualBox” pada mesin pencarian
+-Masuk ke website resmi VirtualBox
+-Klik menu Download
+-Pilih Windows Hosts sesuai sistem operasi
+-Tunggu hingga proses download selesai
+2) Instalasi VirtualBox
+-Buka file installer yang telah diunduh
+-Klik Next
+-Pilih I accept the license agreement
+-Klik Next
+-Tentukan lokasi instalasi
+-Klik Next
+-Klik Yes jika muncul peringatan
+-Centang semua opsi yang tersedia
+-Klik Install
+-Tunggu hingga proses instalasi selesai
+-Klik Finish
