@@ -1,0 +1,64 @@
+# Instalasi Ubuntu
+
+Deskripsi
+Bagian ini menjelaskan proses instalasi sistem operasi Ubuntu pada VirtualBox.
+
+1)Langkah-langkah
+
+A. Download Ubuntu
+-Buka browser
+-Cari “Ubuntu”
+-Masuk ke website resmi Ubuntu
+-Klik Download
+-Unduh file ISO Ubuntu
+
+B. Membuat Virtual Machine
+-Buka aplikasi VirtualBox
+-Klik New
+-Isi nama VM (misalnya: Ubuntu)
+-Masukkan file ISO Ubuntu
+-Hilangkan centang Unattended Installation
+-Klik Next
+
+Pengaturan:
+RAM: 4096 MB
+CPU: 1
+Storage: 25 GB
+Klik Finish
+
+C. Konfigurasi Tambahan
+-Klik Settings
+-Pilih menu Display
+-Atur Video Memory menjadi 128 MB
+-Klik OK
+
+D. Proses Instalasi Ubuntu
+-Jalankan Virtual Machine
+-Pilih Bahasa (Indonesia)
+-Klik Next
+-Pilih keyboard
+-Klik Next
+-Pilih Install Ubuntu
+-Pilih Instalasi Interaktif
+-Pilih Pilihan Baku
+-Pilih Hapus Disk
+-Klik Next
+
+E. Setup Akun
+
+-Masukkan:
+Nama
+Nama komputer
+Username
+Password
+
+F. Pengaturan Sistem
+-Pilih zona waktu
+-Periksa ringkasan instalasi
+-Klik lanjutkan
+
+G. Penyelesaian
+-Tunggu proses instalasi selesai
+-Sistem akan melakukan booting
+-Login ke Ubuntu
+-Masuk ke desktop utama
