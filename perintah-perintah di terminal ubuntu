@@ -1,0 +1,33 @@
+# Perintah-perintah di Terminal
+
+Deskripsi
+Bagian ini berisi perintah dasar Linux yang digunakan untuk mengelola file dan direktori melalui terminal.
+
+A. Menampilkan File dan Folder
+ls → menampilkan daftar file/folder
+ls -l → menampilkan detail file
+ls -la → menampilkan semua file (termasuk hidden)
+
+B. Navigasi Direktori
+cd nama_folder → masuk ke folder
+cd .. → keluar dari folder
+pwd → menampilkan lokasi direktori saat ini
+
+C. Manajemen File dan Folder
+mkdir nama_folder → membuat folder baru
+touch nama_file → membuat file baru
+rm nama_file → menghapus file
+rm -r nama_folder → menghapus folder beserta isi
+
+D. Menyalin dan Memindahkan
+cp sumber tujuan → menyalin file/folder
+mv lama baru → rename file/folder
+mv file /tujuan → memindahkan file
+
+E. Melihat Isi File
+cat nama_file → menampilkan isi file
+
+F. Menambahkan Isi File
+>> → menambahkan isi ke file lain
+Contoh:
+cat file1.txt >> file2.txt
